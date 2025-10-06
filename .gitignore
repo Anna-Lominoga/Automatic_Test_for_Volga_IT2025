@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.egg
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.venv/
+.Python/
+
+# IDE (PyCharm)
+.idea/
+*.iml
+*.ipr
+*.iws
+/.vscode/
+
+# Selenium / WebDriver Manager
+.wdm/
+
+# Allure Reports
+allure-results/
+allure-report/
