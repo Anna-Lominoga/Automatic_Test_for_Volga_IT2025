@@ -42,25 +42,25 @@ class ClickPage:
         Нажимает кнопку "Dog".
         """
         dog_button = self.wait.until(EC.element_to_be_clickable(self.DOG_BUTTON))
-        self.driver.execute_script("arguments[0].click();", dog_button) # Используем JS-клик
+        self.driver.execute_script("arguments[0].click();", dog_button)
 
     def click_pig_button(self):
         """
         Нажимает кнопку "Pig".
         """
         pig_button = self.wait.until(EC.element_to_be_clickable(self.PIG_BUTTON))
-        self.driver.execute_script("arguments[0].click();", pig_button) # Используем JS-клик
+        self.driver.execute_script("arguments[0].click();", pig_button)
 
     def click_cow_button(self):
         """
         Нажимает кнопку "Cow".
         """
         cow_button = self.wait.until(EC.element_to_be_clickable(self.COW_BUTTON))
-        self.driver.execute_script("arguments[0].click();", cow_button) # Используем JS-клик
+        self.driver.execute_script("arguments[0].click();", cow_button)
 
     def get_display_text(self):
         """
         Возвращает текст, отображаемый в области вывода.
         """
-        # Ожидаем, что текст изменится или появится, прежде чем его считывать
+        # Ожидаем, что текст изменится, прежде чем его считывать
         return self.wait.until(EC.presence_of_element_located(self.DISPLAY_TEXT_AREA)).text

@@ -13,7 +13,7 @@ from selenium.webdriver.support.ui import Select
 @pytest.fixture(scope="function")
 def driver():
     chrome_options = Options()
-    chrome_options.add_argument("--headless")  # Headless режим ВКЛЮЧЕН
+    chrome_options.add_argument("--headless")  # Headless режим
     chrome_options.add_argument("--window-size=1920,1080")
 
     service = Service(ChromeDriverManager().install())

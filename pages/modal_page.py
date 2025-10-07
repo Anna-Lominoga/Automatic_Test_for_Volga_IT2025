@@ -2,7 +2,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.remote.webdriver import WebDriver
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
-import time # Временный импорт для time.sleep, можно будет удалить
+import time
 
 class ModalPage:
     """
@@ -46,14 +46,14 @@ class ModalPage:
         Нажимает кнопку "Confirm Popup".
         """
         button = self.wait.until(EC.element_to_be_clickable(self.CONFIRM_POPUP_BUTTON))
-        self.driver.execute_script("arguments[0].click();", button) # Используем JS-клик
+        self.driver.execute_script("arguments[0].click();", button)
 
     def click_prompt_popup(self):
         """
         Нажимает кнопку "Prompt Popup".
         """
         button = self.wait.until(EC.element_to_be_clickable(self.PROMPT_POPUP_BUTTON))
-        self.driver.execute_script("arguments[0].click();", button) # Используем JS-клик
+        self.driver.execute_script("arguments[0].click();", button)
 
     def get_alert_text(self):
         """
@@ -82,19 +82,19 @@ class ModalPage:
         """
         alert = self.wait.until(EC.alert_is_present())
         alert.send_keys(text)
-        alert.accept() # После ввода текста, обычно нажимаем OK
+        alert.accept() # Окно после ввода текста, (OK)
 
     def get_confirm_result_text(self):
         """
         Возвращает текст из области результатов Confirm Popup на странице.
         """
-        # Ожидаем, что элемент с результатом станет видимым и содержать текст
+        # Ожидаем, что элемент с результатом станет видимым
         return self.wait.until(EC.visibility_of_element_located(self.CONFIRM_RESULT_AREA)).text
 
     def get_prompt_result_text(self):
         """
         Возвращает текст из области результатов Prompt Popup на странице.
         """
-        # Ожидаем, что элемент с результатом станет видимым и содержать текст
+        # Ожидаем, что элемент с результатом станет видимым
         return self.wait.until(EC.visibility_of_element_located(self.PROMPT_RESULT_AREA)).text
 

@@ -9,7 +9,7 @@ class FormPage:
 
     def __init__(self, driver: WebDriver):
         """
-        Конструктор класса. Принимает экземпляр WebDriver.
+        Конструктор класса - принимает экземпляр WebDriver.
         """
         self.driver = driver
 

@@ -18,7 +18,7 @@ def driver():
     Фикстура Pytest для инициализации и закрытия драйвера Chrome (в "headless" режиме).
     """
     chrome_options = Options()
-    chrome_options.add_argument("--headless")  # Headless режим ВКЛЮЧЕН
+    chrome_options.add_argument("--headless")
     chrome_options.add_argument("--window-size=1920,1080")
 
     service = Service(ChromeDriverManager().install())

@@ -1,5 +1,5 @@
 import pytest
-import allure  # <-- 1. Импорт allure
+import allure
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from webdriver_manager.chrome import ChromeDriverManager
@@ -12,7 +12,7 @@ def driver():
     Фикстура Pytest для инициализации и закрытия драйвера Chrome (в "headless" режиме).
     """
     chrome_options = Options()
-    chrome_options.add_argument("--headless")  # <-- 2. Headless ВКЛЮЧЕН
+    chrome_options.add_argument("--headless")
     chrome_options.add_argument("--window-size=1920,1080")
 
     service = Service(ChromeDriverManager().install())
