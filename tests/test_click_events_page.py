@@ -46,4 +46,3 @@ def test_animal_sounds(driver):
         assert "Moo!" in click_page.get_display_text()
 
     print("Все тесты для Click Events успешно пройдены!")
-

@@ -97,4 +97,3 @@ class ModalPage:
         """
         # Ожидаем, что элемент с результатом станет видимым
         return self.wait.until(EC.visibility_of_element_located(self.PROMPT_RESULT_AREA)).text
-
