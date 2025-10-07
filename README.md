@@ -1,10 +1,12 @@
 # Автоматизация UI-тестов для Practice Automation Website
 
 Этот проект содержит автоматизированные тесты, написанные на Python с использованием Selenium и Pytest, для проверки 
-функциональности трех страниц сайта: 
-https://practice-automation.com/form-fields - Тесты Формы
-https://practice-automation.com/click-events - Тесты Клика
-https://practice-automation.com/popups - Тесты Модальных Окон
+функциональности трех страниц сайта:
+
+*   [https://practice-automation.com/form-fields/](https://practice-automation.com/form-fields/) - Тесты Формы
+*   [https://practice-automation.com/click-events/](https://practice-automation.com/click-events/) - Тесты Клика
+*   [https://practice-automation.com/popups/](https://practice-automation.com/popups/) - Тесты Модальных Окон
+
 
 ## Используемые технологии
 *   **Язык:** Python 3.13
